@@ -48,9 +48,6 @@ final class NimbusFeatureFlagLayer: NimbusFeatureFlagLayerProviding, Sendable {
         case .aiKillSwitch:
             return checkAiKillSwitchFeature()
 
-        case .appearanceMenu:
-            return checkAppearanceMenuFeature()
-
         case .badCertDomainErrorPage:
             return checkBadCertDomainErrorPageFeature()
 
@@ -335,11 +332,6 @@ final class NimbusFeatureFlagLayer: NimbusFeatureFlagLayerProviding, Sendable {
 
     private func checkAdsClientFeature() -> Bool {
         let config = nimbus.features.adsClient.value()
-        return config.status
-    }
-
-    private func checkAppearanceMenuFeature() -> Bool {
-        let config = nimbus.features.appearanceMenuFeature.value()
         return config.status
     }
 

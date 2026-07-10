@@ -13,7 +13,6 @@ enum FeatureFlagID: String, CaseIterable {
     case addressBarGestureToOpenTabTraySwipe
     case adsClient
     case aiKillSwitch
-    case appearanceMenu
     case badCertDomainErrorPage
     case bookmarksSearchFeature
     case customReaderModeScheme
@@ -100,7 +99,6 @@ enum FeatureFlagID: String, CaseIterable {
                 .addressBarGestureToOpenTabTraySwipe,
                 .adsClient,
                 .aiKillSwitch,
-                .appearanceMenu,
                 .badCertDomainErrorPage,
                 .bookmarksSearchFeature,
                 .customReaderModeScheme,
