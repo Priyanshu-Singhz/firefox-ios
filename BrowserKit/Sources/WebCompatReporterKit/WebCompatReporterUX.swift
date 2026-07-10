@@ -40,4 +40,18 @@ enum WebCompatReporterUX {
         static let height: CGFloat = 50
         static let cornerRadius: CGFloat = 12
     }
+
+    /// The tilted page card on the Report Preview screen, matching the Figma
+    /// (Report Preview: 150×180 card, 16pt corners, 4pt near-white frame, a soft
+    /// #52525e @12% shadow, rotated 1.925° clockwise).
+    enum Thumbnail {
+        static let size = CGSize(width: 150, height: 180)
+        static let cornerRadius: CGFloat = 16
+        static let frameWidth: CGFloat = 4
+        static let tiltDegrees: CGFloat = 1.925
+        static let shadowOpacity: Float = 0.12
+        static let shadowRadius: CGFloat = 7
+        static let shadowOffset = CGSize(width: 0, height: 2)
+        static let verticalPadding: CGFloat = 18
+    }
 }
